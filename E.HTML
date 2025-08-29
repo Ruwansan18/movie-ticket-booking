@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ruwanflix Multi-Page</title>
+<link rel="stylesheet" href="E.css" />
+</head>
+<body>
+
+<header class="header" id="animated-header">RUWANFLIX</header>
+
+<!-- WELCOME PAGE -->
+<section id="welcome-page">
+  <img src="a.jpg" alt="Welcome" />
+  <h1>Welcome to Ruwanflix Cinema</h1>
+  <p>Book your tickets and enjoye the moment with ruwanflix!</p>
+  <button id="btn-get-started">Get Started</button>
+</section>
+
+<!-- LOGIN PAGE -->
+<section id="login-page" class="hidden">
+  <h2>Login to Continue</h2>
+  <form id="login-form">
+    <input type="text" id="username" placeholder="Username" required />
+    <input type="password" id="password" placeholder="Password" required />
+    <button type="submit">Login</button>
+  </form>
+</section>
+
+<!-- MOVIES PAGE -->
+<section id="movies-page" class="hidden">
+  <div class="movie-tabs">
+    <button id="today-tab" class="active-tab">Today's Movies</button>
+    <button id="tomorrow-tab">Tomorrow's Movies</button>
+  </div>
+
+  <div id="movies-list" class="movie-grid"></div>
+
+  <button id="btn-logout-movies">Logout</button>
+</section>
+
+<!-- SEATS PAGE -->
+<section id="seats-page" class="hidden">
+  <h2>Select Your Seats</h2>
+  <div class="screen">SCREEN</div>
+  <div id="seats-container" class="seating"></div>
+  <button id="btn-proceed-payment">Proceed to Payment</button>
+  <button id="btn-back-movies">Back to Movies</button>
+  
+</section>
+
+<!-- PAYMENT PAGE -->
+<section id="payment-page" class="hidden">
+  <h2>Payment Details</h2>
+  <form id="payment-form">
+    <input type="text" placeholder="Card Number" maxlength="16" required />
+    <input type="text" placeholder="Cardholder Name" required />
+    <input type="text" placeholder="Expiry Date (MM/YY)" maxlength="5" required />
+    <input type="text" placeholder="CVV" maxlength="3" required />
+    <button type="submit">Confirm Payment</button>
+  </form>
+  <button id="btn-back-seats">Back to Seat Selection</button>
+</section>
+
+<!-- CONFIRMATION PAGE -->
+<section id="confirmation-page" class="hidden confirmation-section">
+  <h2>Booking Confirmed!</h2>
+  <p>Thank you for booking with Ruwanflix.</p>
+  <button id="btn-book-again">Book Again</button>
+</section>
+
+<script src="E.js"></script>
+</body>
+</html>
